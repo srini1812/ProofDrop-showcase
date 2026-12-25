@@ -2,7 +2,7 @@
 
 **Only the wrong words change.** A document proofreader that keeps your formatting.
 
-**[Clickable concept demo](https://proofdrop-app.vercel.app)** (sample data; includes features planned for later releases)
+**🔗 [Try the concept demo: proofdrop-app.vercel.app](https://proofdrop-app.vercel.app/)** (sample data; includes features planned for later releases)
 
 ![Review screen](screenshots/Review.png)
 
